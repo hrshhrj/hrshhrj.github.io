@@ -688,26 +688,26 @@
         </div>
       </div>
       <div class="reveal d1">
-        <div class="contact-form" id="contactForm">
+        <form class="contact-form" id="contactForm" action="https://formspree.io/f/xpqbanaq" method="post">
           <div class="form-title">Send me a message</div>
           <div class="hp-field" aria-hidden="true">
-            <input tabindex="-1" autocomplete="off" name="website" id="hp-website" type="text">
+            <input tabindex="-1" autocomplete="off" name="_gotcha" id="hp-website" type="text">
           </div>
           <div class="form-group">
             <label for="f-name">YOUR NAME</label>
-            <input type="text" id="f-name" placeholder="e.g. Priya Sharma" maxlength="80" autocomplete="off">
+            <input type="text" id="f-name" name="name" required minlength="2" placeholder="e.g. Priya Sharma" maxlength="80" autocomplete="name">
           </div>
           <div class="form-group">
             <label for="f-email">EMAIL</label>
-            <input type="email" id="f-email" placeholder="you@example.com" maxlength="120">
+            <input type="email" id="f-email" name="email" autocomplete="email" required placeholder="you@example.com" maxlength="120">
           </div>
           <div class="form-group">
             <label for="f-msg">MESSAGE</label>
-            <textarea id="f-msg" rows="4" placeholder="What's on your mind?" maxlength="1000"></textarea>
+            <textarea id="f-msg" name="message" required minlength="10" rows="4" placeholder="What's on your mind?" maxlength="1000"></textarea>
           </div>
-          <button class="form-submit" onclick="submitForm(event)">Send Message</button>
-          <div class="form-msg" id="formMsg"></div>
-        </div>
+          <button class="form-submit" type="submit">Send Message</button>
+          <div class="form-msg" id="formMsg" role="status"></div>
+        </form>
       </div>
     </div>
   </div>

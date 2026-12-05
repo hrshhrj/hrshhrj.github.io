@@ -51,34 +51,27 @@ function printResume() {
 }
 
 /* ── SCROLL REVEAL ── */
-const observer = new IntersectionObserver(entries => {
-  entries.forEach(e => {
-    if (e.isIntersecting) {
-      e.target.classList.add('in');
-      observer.unobserve(e.target);
-    }
-  });
-}, { threshold: 0.07, rootMargin: '0px 0px -40px 0px' });
-document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+if ('IntersectionObserver' in window) {
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('in');
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.07, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  document.documentElement.classList.add('reveal-ready');
+}
 
 /* ── CONTACT FORM ── */
+document.getElementById('contactForm').addEventListener('submit', submitForm);
+
 function submitForm(e) {
   e.preventDefault();
   const msg = document.getElementById('formMsg');
 
   if (document.getElementById('hp-website').value) return;
-
-  const now = Date.now();
-  if (now - formState.lastSubmit < 60000) {
-    formState.count++;
-    if (formState.count > 2) {
-      showMsg('Too many attempts. Please wait a moment.', 'err');
-      return;
-    }
-  } else {
-    formState.count = 1;
-    formState.lastSubmit = now;
-  }
 
   const name    = document.getElementById('f-name').value.trim();
   const email   = document.getElementById('f-email').value.trim();
@@ -88,13 +81,26 @@ function submitForm(e) {
   if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))   { showMsg('Please enter a valid email address.', 'err'); return; }
   if (!message || message.length < 10)                        { showMsg('Message is too short — say a little more!', 'err'); return; }
 
-  const btn = e.target;
+  const form = e.currentTarget;
+  const btn = form.querySelector('.form-submit');
+  if (btn.disabled) return;
+
+  const now = Date.now();
+  if (now - formState.lastSubmit >= 60000) {
+    formState.lastSubmit = now;
+    formState.count = 0;
+  }
+  if (formState.count >= 2) {
+    showMsg('Please wait a minute before sending another message.', 'err');
+    return;
+  }
+  formState.count++;
   btn.textContent = 'Sending…';
   btn.disabled = true;
 
-  fetch('https://formspree.io/f/xpqbanaq', {
+  fetch(form.action, {
     method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
+    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
     body: JSON.stringify({ name, email, message })
   })
   .then(res => {
@@ -119,6 +125,5 @@ function submitForm(e) {
     msg.textContent = text;
     msg.className   = 'form-msg ' + type;
     msg.style.display = 'block';
-    setTimeout(() => { msg.style.display = 'none'; }, 5000);
   }
 }
