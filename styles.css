@@ -14,9 +14,9 @@
   --border: #cccfc7;
   --border-md: #8c999d;
   --border-hi: #2448b6;
-  --serif: 'Cormorant Garamond', Georgia, serif;
-  --sans: 'Outfit', system-ui, sans-serif;
-  --mono: 'JetBrains Mono', monospace;
+  --display: 'Barlow Semi Condensed', 'Arial Narrow', sans-serif;
+  --sans: 'Source Sans 3', system-ui, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
 }
 
 /*RESET*/
@@ -48,7 +48,7 @@ nav.scrolled {
   border-bottom-color: var(--border-md);
 }
 .nav-brand {
-  font-family: var(--serif);
+  font-family: var(--display);
   font-size: 1.2rem;
   font-style: italic;
   color: var(--ink-hi);
@@ -137,13 +137,13 @@ nav.scrolled {
 }
 .hero-label::before { content:''; width:28px; height:1px; background:var(--amber); }
 .hero-h1 {
-  font:600 clamp(3.5rem, 8vw, 8rem)/0.95 var(--serif);
-  letter-spacing:-0.055em;
+  font:600 clamp(3.5rem, 8vw, 8rem)/0.95 var(--display);
+  letter-spacing:-0.025em;
   margin-bottom:1rem;
 }
 .hero-h1 em { font-style:italic; color:var(--amber); }
 .hero-sub {
-  font-family: var(--serif);
+  font-family: var(--display);
   font-size: 1.3rem;
   font-style: italic;
   color: var(--ink-mid);
@@ -208,8 +208,8 @@ nav.scrolled {
   display:block;
 }
 .sec-title {
-  font:600 clamp(2.8rem, 6vw, 5.5rem)/1 var(--serif);
-  letter-spacing:-0.045em;
+  font:600 clamp(2.8rem, 6vw, 5.5rem)/1 var(--display);
+  letter-spacing:-0.02em;
   margin-bottom:1rem;
 }
 .sec-title em { font-style:italic; color:var(--amber); }
@@ -245,7 +245,7 @@ nav.scrolled {
   gap: 1.5rem;
 }
 .about-card { border-top:2px solid var(--amber); }
-.about-card-head { padding:1rem 0; font:italic 1.4rem var(--serif); }
+.about-card-head { padding:1rem 0; font:italic 1.4rem var(--display); }
 
 .info-item {
   display:flex;
@@ -291,7 +291,7 @@ nav.scrolled {
   margin-bottom:0.5rem;
 }
 .skill-cat {
-  font:600 1.6rem/1.1 var(--serif);
+  font:600 1.6rem/1.1 var(--display);
   margin-bottom:1rem;
 }
 .skill-items {
@@ -341,7 +341,7 @@ nav.scrolled {
 
 .proj-header-main { display:flex; flex-direction:column; gap:0.25rem; }
 .proj-title {
-  font:600 clamp(1.4rem, 3vw, 2.3rem)/1.1 var(--serif);
+  font:600 clamp(1.4rem, 3vw, 2.3rem)/1.1 var(--display);
   color:var(--ink-hi);
 }
 .proj-meta {
@@ -445,12 +445,12 @@ nav.scrolled {
 }
 .r-header { margin-bottom:1.5rem; }
 .r-name {
-  font-family:var(--serif);
+  font-family:var(--display);
   font-size:2.4rem; font-weight:700;
   color:var(--ink-hi); margin-bottom:0.2rem;
 }
 .r-title {
-  font-family:var(--serif);
+  font-family:var(--display);
   font-style:italic;
   font-size:1rem;
   color:var(--amber); margin-bottom:0.75rem;
@@ -467,7 +467,7 @@ nav.scrolled {
 }
 .r-section { margin-bottom:1.5rem; }
 .r-section-title {
-  font-family:var(--serif);
+  font-family:var(--display);
   font-size:0.95rem; font-weight:700;
   color:var(--ink-hi);
   letter-spacing:0.08em; text-transform:uppercase;
@@ -589,7 +589,7 @@ nav.scrolled {
   letter-spacing:0.18em; margin-bottom:0.4rem;
 }
 .blog-title {
-  font:600 clamp(1.4rem, 3vw, 2.3rem)/1.15 var(--serif);
+  font:600 clamp(1.4rem, 3vw, 2.3rem)/1.15 var(--display);
   margin-bottom:0.5rem;
 }
 .blog-snip {
@@ -601,7 +601,7 @@ nav.scrolled {
 /* CONTACT */
 .contact-grid { display:grid; grid-template-columns:1fr 1.2fr; gap:4rem; align-items:start; }
 .contact-blurb {
-  font-family:var(--serif);
+  font-family:var(--display);
   font-size:1.6rem; font-weight:600;
   line-height:1.4; color:var(--ink-hi);
   margin-bottom:1rem;
@@ -638,7 +638,7 @@ nav.scrolled {
 .contact-form { border-top:2px solid var(--amber); padding:1.5rem 0; }
 
 .form-title {
-  font-family:var(--serif);
+  font-family:var(--display);
   font-size:1.05rem; font-style:italic;
   color:var(--ink-mid); margin-bottom:1.5rem;
 }
@@ -695,7 +695,7 @@ footer {
   display:flex; justify-content:space-between; align-items:center;
   font-size:0.78rem; color:var(--ink-dim);
 }
-.footer-brand { font-family:var(--serif); font-style:italic; color:var(--ink-mid); }
+.footer-brand { font-family:var(--display); font-style:italic; color:var(--ink-mid); }
 .footer-mono { font-family:var(--mono); font-size:0.66rem; letter-spacing:0.08em; }
 .footer-mono a { color:var(--amber); text-decoration:none; }
 
