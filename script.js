@@ -1,124 +1,120 @@
-/* ── SECURITY ── */
-if (window.top !== window.self) {
-  try { window.top.location.href = window.self.location.href; }
-  catch(e) { document.body.innerHTML = ''; }
+"use strict";
+
+/* Highlight the section currently visible below the fixed navigation. */
+const navigation = document.querySelector(".main-nav");
+const sections = [...document.querySelectorAll("main > section[id]")];
+const navLinks = [...document.querySelectorAll(".nav-links a")];
+
+function updateNavigation() {
+  const marker = navigation.getBoundingClientRect().bottom + 80;
+  let current = sections[0];
+
+  for (const section of sections) {
+    if (section.getBoundingClientRect().top <= marker) {
+      current = section;
+    }
+  }
+
+  for (const link of navLinks) {
+    if (link.hash === `#${current.id}`) {
+      link.setAttribute("aria-current", "location");
+    } else {
+      link.removeAttribute("aria-current");
+    }
+  }
 }
 
-document.querySelectorAll('.protected').forEach(el => {
-  el.addEventListener('contextmenu', e => e.preventDefault());
+updateNavigation();
+window.addEventListener("scroll", updateNavigation, { passive: true });
+window.addEventListener("resize", updateNavigation);
+
+/* Keep one project expanded at a time. */
+const projects = [...document.querySelectorAll("details.project")];
+
+for (const project of projects) {
+  project.addEventListener("toggle", () => {
+    if (!project.open) return;
+
+    for (const other of projects) {
+      if (other !== project && other.open) other.open = false;
+    }
+  });
+}
+
+document.getElementById("print-resume").addEventListener("click", () => {
+  window.print();
 });
 
-const formState = { lastSubmit: 0, count: 0 };
+/* Submit the contact form without leaving the portfolio. */
+const form = document.getElementById("contact-form");
+const status = document.getElementById("form-status");
+const sendButton = form.querySelector('button[type="submit"]');
+const submissionTimes = [];
 
-/* ── NAV SCROLL ── */
-const nav = document.getElementById('mainNav');
-window.addEventListener('scroll', () => {
-  nav.classList.toggle('scrolled', window.scrollY > 20);
+function showStatus(message, state) {
+  status.textContent = message;
+  status.className = `form-status ${state}`;
+}
 
-  let cur = '';
-  const sections = document.querySelectorAll('section[id]');
-  sections.forEach(s => {
-    if (window.scrollY >= s.offsetTop - 200) cur = s.id;
-  });
-  document.querySelectorAll('.nav-links a').forEach(a => {
-    const href = a.getAttribute('href');
-    a.classList.toggle('active', href === '#' + cur);
-  });
-}, { passive: true });
+form.addEventListener("submit", async (event) => {
+  event.preventDefault();
 
-/* ── PROJECT ACCORDION ── */
-function toggleProject(header) {
-  const card = header.closest('.proj-card');
-  const body = card.querySelector('.proj-body');
-  const isOpen = card.classList.contains('open');
+  if (sendButton.disabled || form.elements["_gotcha"].value) return;
 
-  document.querySelectorAll('.proj-card.open').forEach(c => {
-    c.classList.remove('open');
-    c.querySelector('.proj-body').style.maxHeight = '0';
-    c.querySelector('.proj-header').setAttribute('aria-expanded', 'false');
-  });
+  const name = form.elements["name"].value.trim();
+  const email = form.elements["email"].value.trim();
+  const message = form.elements["message"].value.trim();
 
-  if (!isOpen) {
-    card.classList.add('open');
-    body.style.maxHeight = body.scrollHeight + 'px';
-    header.setAttribute('aria-expanded', 'true');
+  if (name.length < 2) {
+    showStatus("Please enter your name.", "error");
+    form.elements["name"].focus();
+    return;
   }
-}
 
-/* ── PRINT RESUME ONLY ── */
-function printResume() {
-  window.print();
-}
+  if (message.length < 10) {
+    showStatus("Please write a message of at least 10 characters.", "error");
+    form.elements["message"].focus();
+    return;
+  }
 
-/* ── SCROLL REVEAL ── */
-const observer = new IntersectionObserver(entries => {
-  entries.forEach(e => {
-    if (e.isIntersecting) {
-      e.target.classList.add('in');
-      observer.unobserve(e.target);
-    }
-  });
-}, { threshold: 0.07, rootMargin: '0px 0px -40px 0px' });
-document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-
-/* ── CONTACT FORM ── */
-function submitForm(e) {
-  e.preventDefault();
-  const msg = document.getElementById('formMsg');
-
-  if (document.getElementById('hp-website').value) return;
+  if (!form.reportValidity()) return;
 
   const now = Date.now();
-  if (now - formState.lastSubmit < 60000) {
-    formState.count++;
-    if (formState.count > 2) {
-      showMsg('Too many attempts. Please wait a moment.', 'err');
-      return;
-    }
-  } else {
-    formState.count = 1;
-    formState.lastSubmit = now;
+  while (submissionTimes.length && now - submissionTimes[0] >= 60000) {
+    submissionTimes.shift();
   }
 
-  const name    = document.getElementById('f-name').value.trim();
-  const email   = document.getElementById('f-email').value.trim();
-  const message = document.getElementById('f-msg').value.trim();
-
-  if (!name || name.length < 2)                               { showMsg('Please enter your name.', 'err'); return; }
-  if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))   { showMsg('Please enter a valid email address.', 'err'); return; }
-  if (!message || message.length < 10)                        { showMsg('Message is too short — say a little more!', 'err'); return; }
-
-  const btn = e.target;
-  btn.textContent = 'Sending…';
-  btn.disabled = true;
-
-  fetch('https://formspree.io/f/xpqbanaq', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ name, email, message })
-  })
-  .then(res => {
-    btn.textContent = 'Send Message';
-    btn.disabled = false;
-    if (res.ok) {
-      document.getElementById('f-name').value  = '';
-      document.getElementById('f-email').value = '';
-      document.getElementById('f-msg').value   = '';
-      showMsg("Message sent! I'll get back to you soon.", 'ok');
-    } else {
-      showMsg('Something went wrong. Try emailing me directly.', 'err');
-    }
-  })
-  .catch(() => {
-    btn.textContent = 'Send Message';
-    btn.disabled = false;
-    showMsg('Something went wrong. Try emailing me directly.', 'err');
-  });
-
-  function showMsg(text, type) {
-    msg.textContent = text;
-    msg.className   = 'form-msg ' + type;
-    msg.style.display = 'block';
-    setTimeout(() => { msg.style.display = 'none'; }, 5000);
+  if (submissionTimes.length >= 2) {
+    showStatus("Please wait a minute before sending another message.", "error");
+    return;
   }
-}
+
+  sendButton.disabled = true;
+  sendButton.textContent = "Sending…";
+  showStatus("", "");
+
+  try {
+    const response = await fetch(form.action, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        "Accept": "application/json"
+      },
+      body: JSON.stringify({ name, email, message })
+    });
+
+    if (!response.ok) throw new Error("Submission failed");
+
+    submissionTimes.push(Date.now());
+    form.reset();
+    showStatus("Message sent! I'll get back to you soon.", "success");
+  } catch {
+    showStatus(
+      "Your message couldn't be sent. Please try again or email me directly.",
+      "error"
+    );
+  } finally {
+    sendButton.disabled = false;
+    sendButton.textContent = "Send Message";
+  }
+});

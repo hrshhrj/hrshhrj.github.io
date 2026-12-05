@@ -1,724 +1,525 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!--
-  ╔═══════════════════════════════════════════════════╗
-  ║         © 2025 Harsh Raj. All Rights Reserved.    ║
-  ║         https://hrshhrj.github.io                 ║
-  ║         Unauthorized copying or reproduction of   ║
-  ║         this website's design, code, or content   ║
-  ║         is strictly prohibited.                   ║
-  ╚═══════════════════════════════════════════════════╝
--->
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Harsh Raj — ECE Student & Builder</title>
-
-<meta http-equiv="X-Content-Type-Options" content="nosniff">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
-
-<!-- Fonts -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet">
-
-<link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Harsh Raj — ECE Student &amp; Builder</title>
+  <meta name="description" content="Harsh Raj, ECE student at DIT University. ESP8266, Arduino, analog circuit and C projects.">
+  <meta property="og:title" content="Harsh Raj — ECE Student &amp; Builder">
+  <meta property="og:description" content="ESP8266, Arduino, analog circuit and C projects.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232448b6'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='15' font-weight='bold' text-anchor='middle' fill='white'%3EHR%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
+  <nav class="main-nav" aria-label="Main navigation">
+    <a href="#hero" class="brand">Harsh <strong>Raj</strong></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#resume">Resume</a></li>
+      <li><a href="#blog">Blog</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
 
-<!-- NAV -->
-<nav id="mainNav">
-  <a href="#hero" class="nav-brand">Harsh <strong>Raj</strong></a>
-  <ul class="nav-links">
-    <li><a href="#about">About</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#resume">Resume</a></li>
-    <li><a href="#blog">Blog</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-</nav>
+  <main>
+    <section id="hero" class="hero">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow hero-label">ECE Student · DIT University, Dehradun</p>
+          <h1>Hello, I'm<br><em>Harsh Raj.</em></h1>
 
-<!-- HERO -->
-<section id="hero">
-  <div class="hero-mesh"></div>
-  <div class="hero-grid-lines"></div>
-  <div class="hero-split">
-  <div class="hero-inner">
-    <div class="hero-label">ECE Student · DIT University, Dehradun</div>
-    <h1 class="hero-h1">
-      Hello, I'm<br><em>Harsh Raj.</em>
-    </h1>
-    <p class="hero-sub">I build hardware. I write code. I'm just getting started.</p>
-    <p class="hero-desc">
-      First-year <b>Electronics & Communication Engineering</b> student with a genuine interest in how things work at the hardware level. I've built circuits from scratch, written C programs that solve real problems, and I'm still learning something new every week.
-    </p>
-    <div class="hero-actions">
-      <a href="#projects" class="btn btn-primary">See My Work</a>
-      <a href="#resume" class="btn btn-outline">View Resume</a>
-    </div>
-  </div><!-- end hero-inner -->
-  <div class="hero-photo-wrap">
-    <div class="hero-photo-frame">
-      <img src="harshpp.jpg" alt="Harsh Raj" class="hero-photo">
-    </div>
-  </div>
-  </div><!-- end hero-split -->
-  <div class="hero-scroll">Scroll</div>
-  <div class="hero-accent-dot d1"></div>
-  <div class="hero-accent-dot d2"></div>
-</section>
+          <div class="maker-mark" role="group" aria-label="Explore my projects">
+            <a href="#hardware-projects" aria-label="Explore hardware projects">
+              <svg viewBox="0 0 32 24" aria-hidden="true">
+                <path d="M2 16h8V6h12v10h8"></path>
+                <circle cx="29" cy="16" r="2"></circle>
+              </svg>
+              Hardware
+            </a>
+            <span aria-hidden="true">/</span>
+            <a href="#coding-projects" aria-label="Explore coding projects">
+              <svg viewBox="0 0 32 24" aria-hidden="true">
+                <path d="m10 6-6 6 6 6m12-12 6 6-6 6m-4-15-4 18"></path>
+              </svg>
+              Code
+            </a>
+          </div>
 
-<!-- ABOUT -->
-<section id="about">
-  <div class="section">
-    <span class="sec-eyebrow reveal">About</span>
-    <h2 class="sec-title reveal">A little bit <em>about me</em></h2>
-    <p class="sec-lead reveal">The person behind the projects.</p>
-    <div class="about-grid">
-      <div class="about-text reveal">
-        <p>
-          I'm currently in my first year of <b>B.Tech in Electronics and Communication Engineering</b> at DIT University, Dehradun (batch 2025–29). I chose ECE because I wanted to understand hardware at a deep level — not just use it, but actually understand what's happening inside the chip, on the board, in the wire.
+          <p class="hero-description">
+            <strong>Electronics &amp; Communication Engineering</strong> student
+            with a genuine interest in how things work at the hardware level.
+            I've built circuits from scratch, written C programs that solve
+            real problems, and I'm still learning something new every week.
+          </p>
+
+          <div class="actions">
+            <a class="button primary" href="#projects">See My Work</a>
+            <a class="button secondary" href="#resume">View Resume</a>
+          </div>
+        </div>
+
+        <div class="portrait-wrap">
+          <div class="portrait-frame">
+            <img src="harshpp.jpg" alt="Harsh Raj" class="portrait" width="800" height="1000">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="section-inner">
+        <p class="eyebrow">About</p>
+        <h2>A little bit <em>about me</em></h2>
+        <p class="section-intro">The person behind the projects.</p>
+
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>
+              I'm studying for my <strong>B.Tech in Electronics and
+              Communication Engineering</strong> at DIT University, Dehradun
+              (batch 2025–29). I chose ECE because I wanted to understand
+              hardware at a deep level — not just use it, but actually
+              understand what's happening inside the chip, on the board,
+              in the wire.
+            </p>
+            <p>
+              So far I've worked on a <strong>smart medicine box</strong>
+              based on the ESP8266, an underground <strong>water leak
+              detector</strong> using Arduino and vibration sensors, a
+              <strong>Knight Rider-style LED scanner</strong> using pure
+              analog ICs without any code, and two <strong>C programs</strong>
+              for a railway reservation system — one using file handling,
+              one using a queue data structure. Every project taught me
+              something I couldn't learn from a textbook alone.
+            </p>
+            <p>
+              I take my projects seriously — proper documentation, clean
+              code, real testing. Outside academics, I'm focused on getting
+              better at embedded systems and building things that actually
+              solve problems in the real world.
+            </p>
+          </div>
+
+          <aside class="quick-info" aria-label="Quick information">
+            <h3>Quick info</h3>
+            <dl>
+              <div><dt>University</dt><dd>DIT University</dd></div>
+              <div><dt>Degree</dt><dd>B.Tech ECE</dd></div>
+              <div><dt>Batch</dt><dd>2025–2029</dd></div>
+              <div><dt>CGPA</dt><dd>8.98 (current)</dd></div>
+              <div><dt>Location</dt><dd>Dehradun, India</dd></div>
+              <div><dt>Projects</dt><dd>5</dd></div>
+              <div><dt>Focus</dt><dd>Embedded Systems</dd></div>
+              <div><dt>Languages</dt><dd>Hindi · English</dd></div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+      <div class="section-inner">
+        <p class="eyebrow">Skills</p>
+        <h2>What I know <em>so far</em></h2>
+        <p class="section-intro">
+          Organized in the order I built things — each project taught me a new layer.
         </p>
-        <p>
-          So far I've built an underground <b>water leak detector</b> using Arduino and vibration sensors, a <b>Knight Rider-style LED scanner</b> using pure analog ICs without any code, and two <b>C programs</b> for a railway reservation system — one using file handling, one using a queue data structure. Every project taught me something I couldn't learn from a textbook alone.
-        </p>
-        <p>
-          I work with a small group of close classmates and I take my projects seriously — proper documentation, clean code, real testing. Outside academics, I'm focused on getting better at embedded systems and building things that actually solve problems in the real world.
-        </p>
-      </div>
-      <div class="about-card reveal d2">
-        <div class="about-card-head">Quick info</div>
-        <div class="info-item">
-          <span class="info-k">UNIVERSITY</span>
-          <span class="info-v">DIT University</span>
-        </div>
-        <div class="info-item">
-          <span class="info-k">DEGREE</span>
-          <span class="info-v">B.Tech ECE</span>
-        </div>
-        <div class="info-item">
-          <span class="info-k">BATCH</span>
-          <span class="info-v">2025 – 2029</span>
-        </div>
-        <div class="info-item">
-          <span class="info-k">LOCATION</span>
-          <span class="info-v">Dehradun, India</span>
-        </div>
-        <div class="info-item">
-          <span class="info-k">PROJECTS DONE</span>
-          <span class="info-v accent">6 completed</span>
-        </div>
-        <div class="info-item">
-          <span class="info-k">FOCUS</span>
-          <span class="info-v blue">Embedded Systems</span>
-        </div>
-        <div class="info-item">
-          <span class="info-k">LANGUAGES</span>
-          <span class="info-v">Hindi · English</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
 
-<hr class="divider">
-
-<!-- SKILLS -->
-<section id="skills">
-  <div class="section">
-    <span class="sec-eyebrow reveal">Skills</span>
-    <h2 class="sec-title reveal">What I know <em>so far</em></h2>
-    <p class="sec-lead reveal">Organized in the order I built things — each project taught me a new layer.</p>
-    <div class="skills-grid">
-      <div class="skill-card reveal">
-        <div class="skill-num">01 / C PROGRAMMING</div>
-        <div class="skill-cat">Code & Problem Solving</div>
-        <ul class="skill-items">
-          <li>C language fundamentals</li>
-          <li>2D arrays & memory management</li>
-          <li>File I/O and data persistence</li>
-          <li>Menu-driven programs</li>
-          <li>Input validation & error handling</li>
-        </ul>
-      </div>
-      <div class="skill-card reveal d1">
-        <div class="skill-num">02 / DATA STRUCTURES</div>
-        <div class="skill-cat">Algorithms & Logic</div>
-        <ul class="skill-items">
-          <li>Circular queue implementation</li>
-          <li>Structs and user-defined types</li>
-          <li>Array-based data management</li>
-          <li>Auto-promotion logic</li>
-          <li>Basic DSA problem-solving</li>
-        </ul>
-      </div>
-      <div class="skill-card reveal d1">
-        <div class="skill-num">03 / ANALOG CIRCUITS</div>
-        <div class="skill-cat">Pure Hardware</div>
-        <ul class="skill-items">
-          <li>NE555 timer (astable mode)</li>
-          <li>CD4017 decade counter</li>
-          <li>Diode OR logic (no IC needed)</li>
-          <li>Clock & frequency calculation</li>
-          <li>Breadboard prototyping</li>
-        </ul>
-      </div>
-      <div class="skill-card reveal d2">
-        <div class="skill-num">04 / EMBEDDED SYSTEMS</div>
-        <div class="skill-cat">Arduino & Sensors</div>
-        <ul class="skill-items">
-          <li>Arduino UNO programming</li>
-          <li>ADXL345 accelerometer via I2C</li>
-          <li>SW-420 vibration sensor</li>
-          <li>PWM buzzer control</li>
-          <li>Interrupt-driven design</li>
-          <li>I2C LCD display integration</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<hr class="divider">
-
-<!-- PROJECTS -->
-<section id="projects">
-  <div class="section">
-    <span class="sec-eyebrow reveal">Projects</span>
-    <h2 class="sec-title reveal">Things I've <em>built</em></h2>
-    <p class="sec-lead reveal">Click any card for a quick breakdown — problem, what I built, result, stack, and what I learned.</p>
-
-    <!-- CODING PROJECTS -->
-    <div class="proj-category-label reveal">
-      <span class="cat-tag coding">C / Coding Projects</span>
-    </div>
-
-    <div class="proj-list">
-
-      <!-- Railway Seat Booking (File Handling) -->
-      <div class="proj-card reveal">
-        <button class="proj-header" onclick="toggleProject(this)" aria-expanded="false">
-          <div class="proj-tag-dot tag-c"></div>
-          <div class="proj-header-main">
-            <span class="proj-title">Railway Seat Booking System</span>
-            <span class="proj-meta">C · File Handling · CSN101</span>
-          </div>
-          <div class="proj-chips">
-            <span class="chip chip-c">C</span>
-            <span class="chip chip-fs">File I/O</span>
-          </div>
-          <span class="proj-toggle">+</span>
-        </button>
-        <div class="proj-body">
-          <div class="proj-body-inner">
-            <div class="proj-summary-grid">
-              <div class="proj-summary-item">
-                <span class="psi-label">Problem</span>
-                <span class="psi-text">Manually tracking train seat availability is error-prone and data is lost when the program closes.</span>
-              </div>
-              <div class="proj-summary-item">
-                <span class="psi-label">What I Built</span>
-                <span class="psi-text">A C program with a 10×4 seat grid, persistent storage via file I/O, and full booking/cancellation operations through a menu-driven CLI.</span>
-              </div>
-              <div class="proj-summary-item">
-                <span class="psi-label">Result</span>
-                <span class="psi-text">Seat data survives program restarts. Booking, cancellation, and display all work with proper input validation and error handling.</span>
-              </div>
-            </div>
-            <div class="proj-footer-row">
-              <div class="proj-stack">
-                <span class="stack-label">Tech Stack</span>
-                <span class="stack-item">C</span>
-                <span class="stack-item">File I/O</span>
-                <span class="stack-item">2D Arrays</span>
-                <span class="stack-item">Structs</span>
-              </div>
-              <div class="proj-learning">
-                <span class="learning-label">Key Learning</span>
-                <span class="learning-text">How file I/O creates persistence — data written to disk survives beyond program execution, which is the foundation of any real-world application.</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Railway Waiting List (DSA) -->
-      <div class="proj-card reveal d1">
-        <button class="proj-header" onclick="toggleProject(this)" aria-expanded="false">
-          <div class="proj-tag-dot tag-dsa"></div>
-          <div class="proj-header-main">
-            <span class="proj-title">Railway Reservation Waiting List</span>
-            <span class="proj-meta">C · Data Structures · CSN102</span>
-          </div>
-          <div class="proj-chips">
-            <span class="chip chip-c">C</span>
-            <span class="chip chip-dsa">DSA</span>
-          </div>
-          <span class="proj-toggle">+</span>
-        </button>
-        <div class="proj-body">
-          <div class="proj-body-inner">
-            <div class="proj-summary-grid">
-              <div class="proj-summary-item">
-                <span class="psi-label">Problem</span>
-                <span class="psi-text">When all seats are booked, passengers need a fair queue system where cancellations automatically promote the next person.</span>
-              </div>
-              <div class="proj-summary-item">
-                <span class="psi-label">What I Built</span>
-                <span class="psi-text">A C program implementing a circular queue for the waiting list and a simple array for confirmed seats — when someone cancels, the queue automatically dequeues and promotes the first waiting passenger.</span>
-              </div>
-              <div class="proj-summary-item">
-                <span class="psi-label">Result</span>
-                <span class="psi-text">Smooth auto-promotion with correct FIFO ordering. All edge cases (full queue, empty queue, invalid IDs) handled cleanly.</span>
-              </div>
-            </div>
-            <div class="proj-footer-row">
-              <div class="proj-stack">
-                <span class="stack-label">Tech Stack</span>
-                <span class="stack-item">C</span>
-                <span class="stack-item">Circular Queue</span>
-                <span class="stack-item">Structs</span>
-                <span class="stack-item">Arrays</span>
-              </div>
-              <div class="proj-learning">
-                <span class="learning-label">Key Learning</span>
-                <span class="learning-text">Circular queues solve the "wasted space" problem of linear queues by wrapping the rear pointer — a small insight that unlocks efficient real-world queue management.</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-    </div><!-- /coding projects -->
-
-    <!-- ECE 1ST YEAR PROJECTS -->
-    <div class="proj-category-label reveal" style="margin-top:2.5rem;">
-      <span class="cat-tag ece">ECE Projects — 1st Year</span>
-    </div>
-
-    <div class="proj-list">
-
-      <!-- Blinking LED -->
-      <div class="proj-card reveal">
-        <button class="proj-header" onclick="toggleProject(this)" aria-expanded="false">
-          <div class="proj-tag-dot tag-ard"></div>
-          <div class="proj-header-main">
-            <span class="proj-title">Blinking LED with Arduino</span>
-            <span class="proj-meta">Arduino · Embedded · Beginner Build</span>
-          </div>
-          <div class="proj-chips">
-            <span class="chip chip-ard">Arduino</span>
-            <span class="chip chip-hw">Hardware</span>
-          </div>
-          <span class="proj-toggle">+</span>
-        </button>
-        <div class="proj-body">
-          <div class="proj-body-inner">
-            <div class="proj-summary-grid">
-              <div class="proj-summary-item">
-                <span class="psi-label">Problem</span>
-                <span class="psi-text">Learning how a microcontroller controls real-world components and how code maps to physical hardware output.</span>
-              </div>
-              <div class="proj-summary-item">
-                <span class="psi-label">What I Built</span>
-                <span class="psi-text">A blinking LED circuit on Arduino UNO using a 220Ω current-limiting resistor, controlled via digitalWrite and delay functions in a loop.</span>
-              </div>
-              <div class="proj-summary-item">
-                <span class="psi-label">Result</span>
-                <span class="psi-text">Clean 1 Hz blink — the first time I saw code directly control a physical light. The foundational project that made embedded systems click for me.</span>
-              </div>
-            </div>
-            <div class="proj-footer-row">
-              <div class="proj-stack">
-                <span class="stack-label">Tech Stack</span>
-                <span class="stack-item">Arduino UNO</span>
-                <span class="stack-item">Arduino IDE</span>
-                <span class="stack-item">LED + Resistor</span>
-              </div>
-              <div class="proj-learning">
-                <span class="learning-label">Key Learning</span>
-                <span class="learning-text">GPIO output mode, current limiting with resistors, and the Arduino loop structure — the absolute foundation of every embedded project that followed.</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- LCD Print -->
-      <div class="proj-card reveal d1">
-        <button class="proj-header" onclick="toggleProject(this)" aria-expanded="false">
-          <div class="proj-tag-dot tag-ard"></div>
-          <div class="proj-header-main">
-            <span class="proj-title">Printing Text on LCD via I2C</span>
-            <span class="proj-meta">Arduino · I2C · LCD Display</span>
-          </div>
-          <div class="proj-chips">
-            <span class="chip chip-ard">Arduino</span>
-            <span class="chip chip-i2c">I2C</span>
-          </div>
-          <span class="proj-toggle">+</span>
-        </button>
-        <div class="proj-body">
-          <div class="proj-body-inner">
-            <div class="proj-summary-grid">
-              <div class="proj-summary-item">
-                <span class="psi-label">Problem</span>
-                <span class="psi-text">Serial monitor only works when connected to a laptop — real embedded systems need standalone display output you can read without a computer.</span>
-              </div>
-              <div class="proj-summary-item">
-                <span class="psi-label">What I Built</span>
-                <span class="psi-text">Interfaced a 1602 LCD display to Arduino UNO using the I2C backpack module, displaying custom messages and live counter values over the I2C bus on just 2 data wires.</span>
-              </div>
-              <div class="proj-summary-item">
-                <span class="psi-label">Result</span>
-                <span class="psi-text">Standalone display showing real-time text without a computer — a fundamental skill used directly in the later Vibration Leak Detector project.</span>
-              </div>
-            </div>
-            <div class="proj-footer-row">
-              <div class="proj-stack">
-                <span class="stack-label">Tech Stack</span>
-                <span class="stack-item">Arduino UNO</span>
-                <span class="stack-item">LCD 1602 I2C</span>
-                <span class="stack-item">LiquidCrystal_I2C</span>
-                <span class="stack-item">Wire Library</span>
-              </div>
-              <div class="proj-learning">
-                <span class="learning-label">Key Learning</span>
-                <span class="learning-text">I2C communication protocol — how two wires (SDA + SCL) can drive multiple devices on the same bus using unique addresses. Used this exact knowledge in the leak detector.</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Larson Scanner -->
-      <div class="proj-card reveal d1">
-        <button class="proj-header" onclick="toggleProject(this)" aria-expanded="false">
-          <div class="proj-tag-dot tag-analog"></div>
-          <div class="proj-header-main">
-            <span class="proj-title">Larson Scanner (Knight Rider LED)</span>
-            <span class="proj-meta">Analog Circuit · NE555 · CD4017 · No Code</span>
-          </div>
-          <div class="proj-chips">
-            <span class="chip chip-analog">Analog</span>
-            <span class="chip chip-hw">Hardware</span>
-          </div>
-          <span class="proj-toggle">+</span>
-        </button>
-        <div class="proj-body">
-          <div class="proj-body-inner">
-            <div class="proj-summary-grid">
-              <div class="proj-summary-item">
-                <span class="psi-label">Problem</span>
-                <span class="psi-text">Can you build a smooth bouncing LED animation using only analog ICs — no microcontroller, no code, just components and logic?</span>
-              </div>
-              <div class="proj-summary-item">
-                <span class="psi-label">What I Built</span>
-                <span class="psi-text">A 5-LED scanner using an NE555 timer in astable mode as the clock and a CD4017 decade counter as the step sequencer. Six 1N4148 diodes wired as OR gates allow LEDs 2, 3 and 4 to fire on both the forward and return sweep — creating the bounce without any programming.</span>
-              </div>
-              <div class="proj-summary-item">
-                <span class="psi-label">Result</span>
-                <span class="psi-text">Sweep speed measured at 1.48–1.52 Hz (within 5% of calculated). 30+ minutes of stable operation, zero false triggers, all five LEDs equally bright.</span>
-              </div>
-            </div>
-            <div class="proj-footer-row">
-              <div class="proj-stack">
-                <span class="stack-label">Tech Stack</span>
-                <span class="stack-item">NE555 Timer</span>
-                <span class="stack-item">CD4017 Counter</span>
-                <span class="stack-item">1N4148 Diodes</span>
-                <span class="stack-item">Breadboard</span>
-              </div>
-              <div class="proj-learning">
-                <span class="learning-label">Key Learning</span>
-                <span class="learning-text">Diodes can work as OR gates without any extra ICs — a real circuit design technique used in professional electronics, and it requires zero programming.</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Vibration Leak Detector -->
-      <div class="proj-card reveal d2">
-        <button class="proj-header" onclick="toggleProject(this)" aria-expanded="false">
-          <div class="proj-tag-dot tag-ard"></div>
-          <div class="proj-header-main">
-            <span class="proj-title">Vibration Leak Detector</span>
-            <span class="proj-meta">Arduino · Accelerometer · I2C · Final Project</span>
-          </div>
-          <div class="proj-chips">
-            <span class="chip chip-ard">Arduino</span>
-            <span class="chip chip-i2c">I2C</span>
-            <span class="chip chip-sensor">Sensors</span>
-          </div>
-          <span class="proj-toggle">+</span>
-        </button>
-        <div class="proj-body">
-          <div class="proj-body-inner">
-            <div class="proj-summary-grid">
-              <div class="proj-summary-item">
-                <span class="psi-label">Problem</span>
-                <span class="psi-text">Underground pipe leaks waste 30–40% of India's treated water. The leaks are invisible, existing detection methods are expensive, and no affordable solution guides you to the exact leak location.</span>
-              </div>
-              <div class="proj-summary-item">
-                <span class="psi-label">What I Built</span>
-                <span class="psi-text">An Arduino-based detector using two SW-420 vibration sensors and an ADXL345 accelerometer. A 1-second rolling average filters noise, a 2-second confirmation timer eliminates false alarms from vehicles, and PWM buzzer volume increases as you approach the leak.</span>
-              </div>
-              <div class="proj-summary-item">
-                <span class="psi-label">Result</span>
-                <span class="psi-text">Zero false alarms in testing. Leak confirmed correctly every time during continuous vibration. Buzzer volume guided accurately to the strongest vibration point. Auto-calibration adjusted correctly across different environments in 3 seconds.</span>
-              </div>
-            </div>
-            <div class="proj-footer-row">
-              <div class="proj-stack">
-                <span class="stack-label">Tech Stack</span>
-                <span class="stack-item">Arduino UNO</span>
-                <span class="stack-item">ADXL345</span>
-                <span class="stack-item">SW-420</span>
-                <span class="stack-item">I2C LCD</span>
-                <span class="stack-item">PWM Buzzer</span>
-              </div>
-              <div class="proj-learning">
-                <span class="learning-label">Key Learning</span>
-                <span class="learning-text">A 1-second rolling average transformed unstable raw sensor data into reliable decisions — filtering is often more important than the sensor itself in real-world embedded systems.</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-    </div><!-- /ece projects -->
-  </div>
-</section>
-
-<hr class="divider">
-
-<!-- RESUME -->
-<section id="resume">
-  <div class="section">
-    <span class="sec-eyebrow reveal">Resume</span>
-    <h2 class="sec-title reveal">My <em>résumé</em></h2>
-    <p class="sec-lead reveal">A printable summary of my education, projects, and skills.</p>
-
-    <div class="resume-toolbar reveal">
-      <button class="btn btn-primary" onclick="printResume()">⎙ Print Resume</button>
-    </div>
-
-    <div class="resume-wrap reveal d1" id="resumeSection">
-      <div class="resume-page">
-
-        <div class="r-header">
-          <div class="r-name">Harsh Raj</div>
-          <div class="r-title">B.Tech Electronics & Communication Engineering · DIT University</div>
-          <div class="r-contact-row">
-            <span>hrshhrj01@gmail.com</span>
-            <span>github.com/hrshhrj</span>
-            <span>linkedin.com/in/hrshhrj</span>
-            <span>Dehradun, India</span>
-            <span>Batch 2025–2029</span>
-          </div>
-        </div>
-
-        <div class="r-section">
-          <div class="r-section-title">Education</div>
-          <div class="r-entry">
-            <div class="r-entry-head">
-              <span class="r-entry-title">DIT University, Dehradun</span>
-              <span class="r-entry-date">2025 – 2029</span>
-            </div>
-            <div class="r-entry-sub">B.Tech Electronics & Communication Engineering</div>
-          </div>
-        </div>
-
-        <div class="r-section">
-          <div class="r-section-title">Projects</div>
-
-          <div class="r-entry">
-            <div class="r-entry-head">
-              <span class="r-entry-title">Vibration Leak Detector</span>
-              <span class="r-entry-date">2025–26 · Dr. Nafees Ahmed</span>
-            </div>
-            <div class="r-entry-sub">Embedded Systems · Arduino · ADXL345 · I2C · SW-420</div>
+        <div class="skills-grid">
+          <article>
+            <p class="skill-label">01 / C Programming</p>
+            <h3>Code &amp; Problem Solving</h3>
             <ul>
-              <li>Built an Arduino-based underground pipe leak detector using vibration sensors and an accelerometer</li>
-              <li>Two SW-420 sensors + ADXL345 accelerometer with 1-second rolling average to eliminate sensor noise</li>
-              <li>2-second confirmation timer filters false alarms from vehicles and footsteps</li>
-              <li>PWM buzzer volume increases as you approach the leak for precise location guidance</li>
+              <li>C language fundamentals</li>
+              <li>2D arrays and memory management</li>
+              <li>File I/O and data persistence</li>
+              <li>Menu-driven programs</li>
+              <li>Input validation and error handling</li>
+            </ul>
+          </article>
+          <article>
+            <p class="skill-label">02 / Data Structures</p>
+            <h3>Algorithms &amp; Logic</h3>
+            <ul>
+              <li>Circular queue implementation</li>
+              <li>Structs and user-defined types</li>
+              <li>Array-based data management</li>
+              <li>Auto-promotion logic</li>
+              <li>Basic DSA problem-solving</li>
+            </ul>
+          </article>
+          <article>
+            <p class="skill-label">03 / Analog Circuits</p>
+            <h3>Pure Hardware</h3>
+            <ul>
+              <li>NE555 timer in astable mode</li>
+              <li>CD4017 decade counter</li>
+              <li>Diode OR logic</li>
+              <li>Clock and frequency calculation</li>
+              <li>Breadboard prototyping</li>
+            </ul>
+          </article>
+          <article>
+            <p class="skill-label">04 / Embedded Systems</p>
+            <h3>Arduino &amp; Sensors</h3>
+            <ul>
+              <li>Arduino UNO programming</li>
+              <li>ADXL345 accelerometer via I2C</li>
+              <li>SW-420 vibration sensor</li>
+              <li>PWM buzzer control</li>
+              <li>ESP8266 (NodeMCU) circuit design</li>
+              <li>I2C LCD and OLED wiring</li>
+              <li>Servo motors and reed switches</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="section-inner">
+        <p class="eyebrow">Projects</p>
+        <h2>Things I've <em>built</em></h2>
+        <p class="section-intro">
+          Select a project to explore the build, results, and what I learned.
+        </p>
+
+        <h3 class="category">1st semester · 2025–26</h3>
+        <div class="project-list">
+          <details class="project" id="coding-projects">
+            <summary>
+              <span class="project-heading">
+                <strong>Railway Seat Booking System</strong>
+                <small>1st semester · 2025–26 · C · File Handling · CSN101</small>
+              </span>
+            </summary>
+            <div class="project-body">
+              <div>
+                <h4>Problem</h4>
+                <p>Seat availability has to stay accurate even after the booking program closes.</p>
+              </div>
+              <div>
+                <h4>What I built</h4>
+                <p>A menu-driven C program with a 10×4 seat grid, booking and cancellation operations, and persistent file storage.</p>
+              </div>
+              <div>
+                <h4>Result</h4>
+                <p>Bookings survive a restart. The program validates seat selections before updating the grid.</p>
+              </div>
+              <p class="project-note"><strong>What I learned</strong> — File I/O lets a program recover its previous state. The in-memory seat grid and the saved file need to agree after every booking or cancellation.</p>
+              <p class="stack">C · File I/O · 2D arrays · Structs</p>
+            </div>
+          </details>
+        </div>
+
+        <h3 class="category">2nd semester · 2025–26</h3>
+        <div class="project-list">
+          <details class="project">
+            <summary>
+              <span class="project-heading">
+                <strong>Railway Waiting List System</strong>
+                <small>2nd semester · 2025–26 · C · Data Structures · CSN102</small>
+              </span>
+            </summary>
+            <div class="project-body">
+              <div>
+                <h4>Problem</h4>
+                <p>When a train is full, a cancellation should give the seat to the first passenger on the waiting list.</p>
+              </div>
+              <div>
+                <h4>What I built</h4>
+                <p>A circular queue for waiting passengers, an array for confirmed seats, and structs for passenger records.</p>
+              </div>
+              <div>
+                <h4>Result</h4>
+                <p>Cancellations automatically promote the next passenger in FIFO order. The menu handles full queues, empty queues, and invalid IDs.</p>
+              </div>
+              <p class="project-note"><strong>What I learned</strong> — Wrapping the rear index allows a fixed-size queue to reuse the space freed by earlier departures.</p>
+              <p class="stack">C · Circular queue · Structs · Arrays</p>
+            </div>
+          </details>
+
+          <details class="project hardware" id="hardware-projects">
+            <summary>
+              <span class="project-heading">
+                <strong>Larson Scanner</strong>
+                <small>2nd semester · 2025–26 · NE555 · CD4017</small>
+              </span>
+            </summary>
+            <div class="project-body">
+              <div>
+                <h4>Problem</h4>
+                <p>Build a five-LED display that sweeps in both directions using discrete circuitry.</p>
+              </div>
+              <div>
+                <h4>What I built</h4>
+                <p>An NE555 provides the clock, a CD4017 steps through the sequence, and six 1N4148 diodes let the middle LEDs light on both passes.</p>
+              </div>
+              <div>
+                <h4>Result</h4>
+                <p>The measured clock rate was 1.48–1.52 Hz. The circuit ran for over 30 minutes with no false triggers during testing.</p>
+              </div>
+              <p class="project-note"><strong>What I learned</strong> — Diodes can combine counter outputs to create a return sweep without adding another logic IC.</p>
+              <figure class="circuit">
+                <a href="circuit-larson-scanner.png" target="_blank" rel="noopener noreferrer" aria-label="Open the Larson Scanner circuit diagram in full size">
+                  <img src="circuit-larson-scanner.png" alt="Circuit diagram of the Larson Scanner: an NE555 timer feeding a CD4017 counter, with six diodes and five LEDs on a 9 V supply" width="1267" height="840" loading="lazy">
+                </a>
+                <figcaption>Circuit diagram — click or tap to open full size</figcaption>
+              </figure>
+              <p class="stack">NE555 timer · CD4017 counter · 1N4148 diodes · Breadboard</p>
+            </div>
+          </details>
+
+          <details class="project hardware">
+            <summary>
+              <span class="project-heading">
+                <strong>Vibration Leak Detector</strong>
+                <small>2nd semester · 2025–26 · Arduino · ADXL345 · SW420 · I2C</small>
+              </span>
+            </summary>
+            <div class="project-body">
+              <div>
+                <h4>Problem</h4>
+                <p>An underground pipe leak can be hard to pinpoint from the surface. Footsteps and passing vehicles also produce vibrations.</p>
+              </div>
+              <div>
+                <h4>What I built</h4>
+                <p>An Arduino UNO reads two SW-420 sensors and an ADXL345 accelerometer. A one-second rolling average filters noise, and a two-second confirmation window rejects brief disturbances.</p>
+              </div>
+              <div>
+                <h4>Result</h4>
+                <p>During prototype testing, continuous vibration triggered detection and brief disturbances produced no false alarms. Buzzer volume increased toward the strongest signal.</p>
+              </div>
+              <p class="project-note"><strong>What I learned</strong> — Watching how long a signal persists made it easier to distinguish sustained vibration from a short spike.</p>
+              <figure class="circuit">
+                <a href="circuit-leak-detector.png" target="_blank" rel="noopener noreferrer" aria-label="Open the Vibration Leak Detector circuit diagram in full size">
+                  <img src="circuit-leak-detector.png" alt="Circuit diagram of the Vibration Leak Detector: an Arduino UNO connected to two SW-420 sensors, an ADXL345 accelerometer, an I2C LCD, a buzzer and an LED" width="1351" height="866" loading="lazy">
+                </a>
+                <figcaption>Circuit diagram — click or tap to open full size</figcaption>
+              </figure>
+              <p class="stack">Arduino UNO · ADXL345 · SW-420 · I2C LCD · PWM buzzer</p>
+            </div>
+          </details>
+        </div>
+
+        <h3 class="category">3rd semester · 2026–27</h3>
+        <div class="project-list">
+          <details class="project hardware">
+            <summary>
+              <span class="project-heading">
+                <strong>Smart Medicine Box</strong>
+                <small>3rd semester · 2026–27 · ESP8266 · Servos · Reed switches · OLED</small>
+              </span>
+            </summary>
+            <div class="project-body">
+              <div>
+                <h4>Problem</h4>
+                <p>Medicines are easy to forget or mix up when doses have to be tracked by memory.</p>
+              </div>
+              <div>
+                <h4>Design</h4>
+                <p>A NodeMCU ESP8266 board connected to two servo motors, two reed switches, two indicator LEDs and an I2C OLED display.</p>
+              </div>
+              <div>
+                <h4>Circuit details</h4>
+                <p>The servos run from a separate 5 V adapter rail with a 470 µF capacitor and a shared ground. The reed switch on D0 uses an external 10 kΩ pull-up.</p>
+              </div>
+              <figure class="circuit">
+                <a href="circuit-medicine-box.png" target="_blank" rel="noopener noreferrer" aria-label="Open the Smart Medicine Box circuit diagram in full size">
+                  <img src="circuit-medicine-box.png" alt="Circuit diagram of the Smart Medicine Box: a NodeMCU ESP8266 connected to two servos, two reed switches, two LEDs, an I2C OLED and a 470 µF capacitor on a 5 V rail" width="1057" height="862" loading="lazy">
+                </a>
+                <figcaption>Circuit diagram — click or tap to open full size</figcaption>
+              </figure>
+              <p class="stack">NodeMCU ESP8266 · Servo motors · Reed switches · I2C OLED · LEDs · 470 µF capacitor</p>
+            </div>
+          </details>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="resume">
+      <div class="section-inner">
+        <div class="resume-intro">
+          <p class="eyebrow">Resume</p>
+          <h2>My <em>résumé</em></h2>
+          <p class="section-intro">A printable summary of my education, projects, and skills.</p>
+          <button type="button" id="print-resume" class="button primary">Print Resume</button>
+        </div>
+
+        <article class="resume-page">
+          <header>
+            <h3>Harsh Raj</h3>
+            <p>B.Tech Electronics &amp; Communication Engineering · DIT University</p>
+            <p class="resume-contact">
+              <a href="mailto:hrshhrj01@gmail.com">hrshhrj01@gmail.com</a> ·
+              <a href="https://github.com/hrshhrj" target="_blank" rel="noopener noreferrer">github.com/hrshhrj</a> ·
+              <a href="https://www.linkedin.com/in/hrshhrj/" target="_blank" rel="noopener noreferrer">linkedin.com/in/hrshhrj</a> ·
+              Dehradun, India · Batch 2025–2029
+            </p>
+          </header>
+
+          <h4>Education</h4>
+          <div class="resume-entry">
+            <h5>B.Tech, Electronics &amp; Communication Engineering</h5>
+            <p class="meta">DIT University, Dehradun, Uttarakhand · 2025–2029 ·<strong> CGPA 8.98 (current)</strong></p>
+          </div>
+          <div class="resume-entry">
+            <h5>Class 12 (CBSE)</h5>
+            <p class="meta">New Holy Ganges Public School, Khagaria, Bihar · 2023–24 ·<strong> 404/500 (80.8%)</strong></p>
+          </div>
+          <div class="resume-entry">
+            <h5>Class 10 (CBSE)</h5>
+            <p class="meta">New Holy Ganges Public School, Khagaria, Bihar · 2021–22 ·<strong> 437/500 (87.4%)</strong></p>
+          </div>
+
+          <h4>Projects</h4>
+          <div class="resume-entry">
+            <h5>Railway Seat Booking System</h5>
+            <p class="meta">1st semester · 2025–26 · Ms. Riya Dhama · CSN101</p>
+            <ul>
+              <li>Built a 10×4 seat grid with bookings saved to disk between sessions.</li>
+              <li>Implemented booking, cancellation, and seat display with input validation.</li>
+            </ul>
+          </div>
+          <div class="resume-entry">
+            <h5>Railway Waiting List System</h5>
+            <p class="meta">2nd semester · 2025–26 · Sanjay Kumar · CSN102</p>
+            <ul>
+              <li>Implemented a circular waiting queue with automatic promotion on cancellation.</li>
+              <li>Used structs to manage passenger records in a menu-driven C program.</li>
+            </ul>
+          </div>
+          <div class="resume-entry">
+            <h5>Larson Scanner (Knight Rider LED Display)</h5>
+            <p class="meta">2nd semester · 2025–26 · Dr. Saurabh Mishra</p>
+            <ul>
+              <li>Built a bouncing LED sequence with an NE555, a CD4017, and six diodes.</li>
+              <li>Measured 1.48–1.52 Hz and tested continuous operation for over 30 minutes.</li>
+            </ul>
+          </div>
+          <div class="resume-entry">
+            <h5>Vibration Leak Detector</h5>
+            <p class="meta">2nd semester · 2025–26 · Dr. Nafees Ahmed</p>
+            <ul>
+              <li>Combined two SW-420 sensors and an ADXL345 accelerometer on an Arduino UNO.</li>
+              <li>Filtered readings with a one-second rolling average and a two-second confirmation timer.</li>
+              <li>Used PWM buzzer volume to guide the operator toward the strongest vibration.</li>
+            </ul>
+          </div>
+          <div class="resume-entry">
+            <h5>Smart Medicine Box</h5>
+            <p class="meta">3rd semester · 2026–27 · ESP8266</p>
+            <ul>
+              <li>Designed a NodeMCU circuit with two servos, two reed switches, two LEDs and an I2C OLED.</li>
+              <li>Planned a separate 5 V servo rail with a 470 µF capacitor and shared ground.</li>
             </ul>
           </div>
 
-          <div class="r-entry">
-            <div class="r-entry-head">
-              <span class="r-entry-title">Larson Scanner (Knight Rider LED Display)</span>
-              <span class="r-entry-date">2025–26 · Dr. Saurabh Mishra</span>
-            </div>
-            <div class="r-entry-sub">Analog Circuit · NE555 · CD4017 · No Microcontroller</div>
-            <ul>
-              <li>Built a bouncing LED display using only two ICs and six diodes — zero programming</li>
-              <li>NE555 in astable mode generates 1.5 Hz clock; CD4017 steps through 8 LED positions</li>
-              <li>Used 1N4148 diodes as OR gates to make middle LEDs fire on both forward and return sweep</li>
-              <li>Verified at 1.48–1.52 Hz (within 5% of calculated), 30+ minutes stable with no false triggers</li>
-            </ul>
-          </div>
+          <h4>Technical skills</h4>
+          <dl class="resume-skills">
+            <div><dt>Languages</dt><dd>C, Arduino (C++)</dd></div>
+            <div><dt>Hardware</dt><dd>Arduino UNO, NodeMCU ESP8266, breadboard prototyping</dd></div>
+            <div><dt>Data structures</dt><dd>Arrays, circular queue, structs</dd></div>
+            <div><dt>ICs and sensors</dt><dd>NE555, CD4017, ADXL345, SW-420, reed switches, servos</dd></div>
+            <div><dt>Protocols</dt><dd>I2C, PWM, GPIO</dd></div>
+            <div><dt>Tools</dt><dd>Arduino IDE, GCC, Tinkercad, VS Code</dd></div>
+          </dl>
 
-          <div class="r-entry">
-            <div class="r-entry-head">
-              <span class="r-entry-title">Railway Waiting List System</span>
-              <span class="r-entry-date">2025–26 · Sanjay Kumar</span>
-            </div>
-            <div class="r-entry-sub">Software · C · Data Structures (CSN102)</div>
-            <ul>
-              <li>Implemented circular queue for waiting list with auto-promotion on cancellation</li>
-              <li>Used structs to manage passenger records; menu-driven CLI with full error handling</li>
-            </ul>
-          </div>
-
-          <div class="r-entry">
-            <div class="r-entry-head">
-              <span class="r-entry-title">Railway Seat Booking System</span>
-              <span class="r-entry-date">2025–26 · Ms. Riya Dhama</span>
-            </div>
-            <div class="r-entry-sub">Software · C · File Handling (CSN101)</div>
-            <ul>
-              <li>10×4 seat grid with persistent storage via file I/O — data survives program restart</li>
-              <li>Full booking, cancellation, and display operations with input validation</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="r-section">
-          <div class="r-section-title">Technical Skills</div>
-          <div class="r-skills-grid">
-            <div class="r-skill-row"><span class="r-skill-label">Languages:</span><span>C, Arduino (C++)</span></div>
-            <div class="r-skill-row"><span class="r-skill-label">Hardware:</span><span>Arduino UNO, breadboard prototyping</span></div>
-            <div class="r-skill-row"><span class="r-skill-label">Data Structures:</span><span>Arrays, circular queue, structs</span></div>
-            <div class="r-skill-row"><span class="r-skill-label">ICs / Sensors:</span><span>NE555, CD4017, ADXL345, SW-420</span></div>
-            <div class="r-skill-row"><span class="r-skill-label">Protocols:</span><span>I2C, PWM, GPIO interrupts</span></div>
-            <div class="r-skill-row"><span class="r-skill-label">Tools:</span><span>Arduino IDE, GCC, Tinkercad, VS Code</span></div>
-          </div>
-        </div>
-
-        <div class="r-section">
-          <div class="r-section-title">Languages</div>
-          <div class="r-skills-grid">
-            <div class="r-skill-row"><span class="r-skill-label">Hindi:</span><span>Native</span></div>
-            <div class="r-skill-row"><span class="r-skill-label">English:</span><span>Fluent (academic & professional)</span></div>
-          </div>
-        </div>
-
-        <div class="r-section">
-          <div class="r-section-title">Interests</div>
-          <div style="font-size:0.82rem;color:var(--ink-mid);">
-            Embedded systems design, analog circuit fundamentals, hardware problem-solving, entrepreneurship in the hardware/tech space.
-          </div>
-        </div>
-
+          <h4>Languages</h4>
+          <p>Hindi — Native · English — Fluent</p>
+          <h4>Interests</h4>
+          <p>Embedded systems design, analog circuits, hardware problem-solving, and entrepreneurship in hardware and technology.</p>
+        </article>
       </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<hr class="divider">
-
-<!-- BLOG -->
-<section id="blog" class="blog-section">
-  <div class="section">
-    <span class="sec-eyebrow reveal">Blog</span>
-    <h2 class="sec-title reveal">Notes & <em>writings</em></h2>
-    <p class="sec-lead reveal">Writing about things I'm learning — circuits, code, mistakes I made, and how I fixed them.</p>
-    <div class="blog-grid">
-      <a href="https://dev.to/hrshhrj/why-the-ne555-timer-is-the-most-satisfying-chip-ive-ever-used-5cij" target="_blank" rel="noopener noreferrer" class="blog-card reveal">
-        <div class="blog-thumb t1">⚡</div>
-        <div class="blog-info">
-          <div class="blog-date">MAY 2025 · DEV.TO</div>
-          <div class="blog-title">Why the NE555 timer is the most satisfying chip I've ever used</div>
-          <div class="blog-snip">One chip, one capacitor, two resistors — and you have a clock. There's something beautiful about that simplicity.</div>
-          <span class="blog-soon">Read on Dev.to →</span>
-        </div>
-      </a>
-      <a href="https://dev.to/hrshhrj/what-the-leak-detector-taught-me-about-real-world-noise-1c7a" target="_blank" rel="noopener noreferrer" class="blog-card reveal d1">
-        <div class="blog-thumb t2">🔧</div>
-        <div class="blog-info">
-          <div class="blog-date">MAY 2025 · DEV.TO</div>
-          <div class="blog-title">What the leak detector taught me about real-world noise</div>
-          <div class="blog-snip">The raw sensor data was chaos. Here's how a rolling average and a 2-second timer turned it into something useful.</div>
-          <span class="blog-soon">Read on Dev.to →</span>
-        </div>
-      </a>
-      <a href="https://dev.to/hrshhrj/first-year-ece-what-i-actually-learned-vs-what-i-expected-30kg" target="_blank" rel="noopener noreferrer" class="blog-card reveal d2">
-        <div class="blog-thumb t3">📖</div>
-        <div class="blog-info">
-          <div class="blog-date">MAY 2025 · DEV.TO</div>
-          <div class="blog-title">First year ECE — what I actually learned vs what I expected</div>
-          <div class="blog-snip">I expected theory. I got theory. But the projects in between made all the difference. An honest account.</div>
-          <span class="blog-soon">Read on Dev.to →</span>
-        </div>
-      </a>
-    </div>
-  </div>
-</section>
-
-<hr class="divider">
-
-<!-- CONTACT -->
-<section id="contact" class="contact-section">
-  <div class="section">
-    <span class="sec-eyebrow reveal">Contact</span>
-    <h2 class="sec-title reveal">Let's <em>connect</em></h2>
-    <div class="contact-grid">
-      <div class="contact-left reveal">
-        <p class="contact-blurb">Open to internships, collaborations, and <em>interesting conversations.</em></p>
-        <p class="contact-note">
-          I'm a first-year student so I'm still building my foundation. But if you have something interesting — a project, an opportunity, or just want to talk hardware — feel free to reach out.
-        </p>
-        <div class="contact-details">
-          <a href="mailto:hrshhrj01@gmail.com" class="c-item">
-            <div class="c-icon">✉</div>
-            <span>hrshhrj01@gmail.com</span>
+    <section id="blog">
+      <div class="section-inner">
+        <p class="eyebrow">Blog</p>
+        <h2>Notes &amp; <em>writings</em></h2>
+        <p class="section-intro">Writing about circuits, code, mistakes I made, and how I fixed them.</p>
+        <div class="writing-list">
+          <a href="https://dev.to/hrshhrj/why-the-ne555-timer-is-the-most-satisfying-chip-ive-ever-used-5cij"
+             target="_blank" rel="noopener noreferrer">
+            <span class="meta">May 2026 · DEV.to</span>
+            <div>
+              <h3>Why the NE555 timer is the most satisfying chip I've ever used</h3>
+              <p>One chip, one capacitor, two resistors — and you have a clock.</p>
+            </div>
+            <span class="read-link">Read on DEV.to →</span>
           </a>
-          <a href="https://github.com/hrshhrj" target="_blank" rel="noopener noreferrer" class="c-item">
-            <div class="c-icon">⌥</div>
-            <span>github.com/hrshhrj</span>
+          <a href="https://dev.to/hrshhrj/what-the-leak-detector-taught-me-about-real-world-noise-1c7a"
+             target="_blank" rel="noopener noreferrer">
+            <span class="meta">May 2026 · DEV.to</span>
+            <div>
+              <h3>What the leak detector taught me about real-world noise</h3>
+              <p>How a rolling average and a two-second timer turned noisy readings into useful signals.</p>
+            </div>
+            <span class="read-link">Read on DEV.to →</span>
           </a>
-          <a href="https://www.linkedin.com/in/hrshhrj/" target="_blank" rel="noopener noreferrer" class="c-item">
-            <div class="c-icon">in</div>
-            <span>linkedin.com/in/hrshhrj</span>
+          <a href="https://dev.to/hrshhrj/first-year-ece-what-i-actually-learned-vs-what-i-expected-30kg"
+             target="_blank" rel="noopener noreferrer">
+            <span class="meta">May 2026 · DEV.to</span>
+            <div>
+              <h3>First year ECE — what I actually learned vs what I expected</h3>
+              <p>I expected theory. The projects in between made all the difference.</p>
+            </div>
+            <span class="read-link">Read on DEV.to →</span>
           </a>
         </div>
       </div>
-      <div class="reveal d1">
-        <div class="contact-form" id="contactForm">
-          <div class="form-title">Send me a message</div>
-          <div class="hp-field" aria-hidden="true">
-            <input tabindex="-1" autocomplete="off" name="website" id="hp-website" type="text">
+    </section>
+
+    <section id="contact">
+      <div class="section-inner">
+        <p class="eyebrow">Contact</p>
+        <h2>Let's <em>connect</em></h2>
+        <div class="contact-grid">
+          <div>
+            <p class="contact-lead">Open to internships, collaborations, and <em>interesting conversations.</em></p>
+            <p>I'm an ECE student, so I'm still building my foundation. If you have a project, an opportunity, or just want to talk hardware, feel free to reach out.</p>
+            <ul class="contact-links">
+              <li><a href="mailto:hrshhrj01@gmail.com">hrshhrj01@gmail.com</a></li>
+              <li><a href="https://github.com/hrshhrj" target="_blank" rel="noopener noreferrer">github.com/hrshhrj</a></li>
+              <li><a href="https://www.linkedin.com/in/hrshhrj/" target="_blank" rel="noopener noreferrer">linkedin.com/in/hrshhrj</a></li>
+            </ul>
           </div>
-          <div class="form-group">
-            <label for="f-name">YOUR NAME</label>
-            <input type="text" id="f-name" placeholder="e.g. Priya Sharma" maxlength="80" autocomplete="off">
-          </div>
-          <div class="form-group">
-            <label for="f-email">EMAIL</label>
-            <input type="email" id="f-email" placeholder="you@example.com" maxlength="120">
-          </div>
-          <div class="form-group">
-            <label for="f-msg">MESSAGE</label>
-            <textarea id="f-msg" rows="4" placeholder="What's on your mind?" maxlength="1000"></textarea>
-          </div>
-          <button class="form-submit" onclick="submitForm(event)">Send Message</button>
-          <div class="form-msg" id="formMsg"></div>
+
+          <form id="contact-form" action="https://formspree.io/f/xpqbanaq" method="post">
+            <h3>Send me a message</h3>
+            <div hidden aria-hidden="true">
+              <input type="text" name="_gotcha" tabindex="-1" autocomplete="off">
+            </div>
+
+            <label for="visitor-name">Your name</label>
+            <input id="visitor-name" name="name" type="text" autocomplete="name"
+                   required minlength="2" maxlength="80" placeholder="e.g. Priya Sharma">
+
+            <label for="visitor-email">Email</label>
+            <input id="visitor-email" name="email" type="email" autocomplete="email"
+                   required maxlength="120" placeholder="you@example.com">
+
+            <label for="visitor-message">Message</label>
+            <textarea id="visitor-message" name="message" rows="4" required
+                      minlength="10" maxlength="1000" placeholder="What's on your mind?"></textarea>
+
+            <button type="submit" class="button primary">Send Message</button>
+            <p id="form-status" class="form-status" role="status"></p>
+          </form>
         </div>
       </div>
-    </div>
-  </div>
-</section>
+    </section>
+  </main>
 
-<!-- FOOTER -->
-<footer>
-  <span class="footer-brand">Harsh Raj — ECE Student</span>
-  <span class="footer-mono">DIT University · Dehradun · 2025 &nbsp;|&nbsp; <a href="#hero">Back to top ↑</a></span>
-</footer>
-
-<script src="script.js"></script>
+  <footer>
+    <span>Harsh Raj — ECE Student</span>
+    <span>DIT University · Dehradun &nbsp;|&nbsp; <a href="#hero">Back to top ↑</a></span>
+  </footer>
 </body>
 </html>
