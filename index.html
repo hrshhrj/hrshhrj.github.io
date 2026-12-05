@@ -48,7 +48,22 @@
     <h1 class="hero-h1">
       Hello, I'm<br><em>Harsh Raj.</em>
     </h1>
-    <p class="hero-sub">I build hardware. I write code. I'm just getting started.</p>
+    <div class="maker-mark" role="group" aria-label="Explore my projects">
+      <a class="maker-link" href="#hardware-projects" aria-label="Explore hardware projects">
+        <svg viewBox="0 0 32 24" aria-hidden="true" focusable="false">
+          <path d="M2 16h8V6h12v10h8"/>
+          <circle cx="29" cy="16" r="2"/>
+        </svg>
+        <span>Hardware</span>
+      </a>
+      <span class="maker-divider" aria-hidden="true">/</span>
+      <a class="maker-link" href="#coding-projects" aria-label="Explore coding projects">
+        <svg viewBox="0 0 32 24" aria-hidden="true" focusable="false">
+          <path d="m10 6-6 6 6 6m12-12 6 6-6 6m-4-15-4 18"/>
+        </svg>
+        <span>Code</span>
+      </a>
+    </div>
     <p class="hero-desc">
       First-year <b>Electronics & Communication Engineering</b> student with a genuine interest in how things work at the hardware level. I've built circuits from scratch, written C programs that solve real problems, and I'm still learning something new every week.
     </p>
@@ -186,7 +201,7 @@
     <p class="sec-lead reveal">Select a project to explore the build, results, and what I learned.</p>
 
     <!-- CODING PROJECTS -->
-    <div class="proj-category-label reveal">
+    <div class="proj-category-label reveal" id="coding-projects">
       <span class="cat-tag coding">C / Coding Projects</span>
     </div>
 
@@ -289,7 +304,7 @@
     </div><!-- /coding projects -->
 
     <!-- ECE 1ST YEAR PROJECTS -->
-    <div class="proj-category-label reveal" style="margin-top:2.5rem;">
+    <div class="proj-category-label reveal" id="hardware-projects" style="margin-top:2.5rem;">
       <span class="cat-tag ece">ECE Projects — 1st Year</span>
     </div>
 

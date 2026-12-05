@@ -142,13 +142,47 @@ nav.scrolled {
   margin-bottom:1rem;
 }
 .hero-h1 em { font-style:italic; color:var(--amber); }
-.hero-sub {
-  font-family: var(--display);
-  font-size: 1.3rem;
-  font-style: italic;
-  color: var(--ink-mid);
-  margin-bottom: 2rem;
-  font-weight: 300;
+/* Two project shortcuts form the maker's signature below the hero title. */
+.maker-mark {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:0.55rem;
+  margin:0.6rem 0 1.6rem;
+  font:600 1.2rem/1.1 var(--display);
+}
+.maker-link {
+  display:inline-flex;
+  align-items:center;
+  gap:0.45rem;
+  min-height:44px;
+  color:var(--amber);
+  text-decoration:none;
+}
+.maker-divider { color:var(--border-md); }
+.maker-link svg {
+  width:1.7rem;
+  height:1.35rem;
+  overflow:visible;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:2;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+.maker-link circle { fill:currentColor; }
+.maker-link:is(:hover, :focus-visible, :active) span {
+  text-decoration:underline;
+  text-underline-offset:0.22em;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .maker-link:is(:hover, :focus-visible, :active) path {
+    animation:trace-mark 0.55s ease-out;
+  }
+  @keyframes trace-mark {
+    from { stroke-dasharray:80; stroke-dashoffset:80; }
+    to { stroke-dasharray:80; stroke-dashoffset:0; }
+  }
 }
 .hero-desc {
   font-size: 1rem;
