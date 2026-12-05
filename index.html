@@ -18,11 +18,6 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
 
-<!-- Fonts -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@0,400;0,600;0,700;1,400;1,600&amp;family=Source+Sans+3:ital,wght@0,300..700;1,300..700&amp;display=swap" rel="stylesheet">
-
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -65,7 +60,7 @@
       </a>
     </div>
     <p class="hero-desc">
-      First-year <b>Electronics & Communication Engineering</b> student with a genuine interest in how things work at the hardware level. I've built circuits from scratch, written C programs that solve real problems, and I'm still learning something new every week.
+      <b>Electronics & Communication Engineering</b> student with a genuine interest in how things work at the hardware level. I've built circuits from scratch, written C programs that solve real problems, and I'm still learning something new every week.
     </p>
     <div class="hero-actions">
       <a href="#projects" class="btn btn-primary">See My Work</a>
@@ -89,10 +84,10 @@
     <div class="about-grid">
       <div class="about-text reveal">
         <p>
-          I'm currently in my first year of <b>B.Tech in Electronics and Communication Engineering</b> at DIT University, Dehradun (batch 2025–29). I chose ECE because I wanted to understand hardware at a deep level — not just use it, but actually understand what's happening inside the chip, on the board, in the wire.
+          I'm studying for my <b>B.Tech in Electronics and Communication Engineering</b> at DIT University, Dehradun (batch 2025–29). I chose ECE because I wanted to understand hardware at a deep level — not just use it, but actually understand what's happening inside the chip, on the board, in the wire.
         </p>
         <p>
-          So far I've built an underground <b>water leak detector</b> using Arduino and vibration sensors, a <b>Knight Rider-style LED scanner</b> using pure analog ICs without any code, and two <b>C programs</b> for a railway reservation system — one using file handling, one using a queue data structure. Every project taught me something I couldn't learn from a textbook alone.
+          So far I've built an underground <b>water leak detector</b> using Arduino and vibration sensors, a <b>Knight Rider-style LED scanner</b> using pure analog ICs without any code, and two <b>C programs</b> for a railway reservation system — one using file handling, one using a queue data structure. In my third semester I built a <b>smart medicine reminder box</b>. Every project taught me something I couldn't learn from a textbook alone.
         </p>
         <p>
           I work with a small group of close classmates and I take my projects seriously — proper documentation, clean code, real testing. Outside academics, I'm focused on getting better at embedded systems and building things that actually solve problems in the real world.
@@ -117,8 +112,8 @@
           <span class="info-v">Dehradun, India</span>
         </div>
         <div class="info-item">
-          <span class="info-k">PROJECTS DONE</span>
-          <span class="info-v accent">6 completed</span>
+          <span class="info-k">FEATURED PROJECTS</span>
+          <span class="info-v accent">5 projects</span>
         </div>
         <div class="info-item">
           <span class="info-k">FOCUS</span>
@@ -213,7 +208,7 @@
           <div class="proj-tag-dot tag-c"></div>
           <div class="proj-header-main">
             <span class="proj-title">Railway Seat Booking System</span>
-            <span class="proj-meta">C · File Handling · CSN101</span>
+            <span class="proj-meta">1st semester · 2025–26 · C · File Handling · CSN101</span>
           </div>
           <div class="proj-chips">
             <span class="chip chip-c">C</span>
@@ -259,8 +254,8 @@
         <button class="proj-header" onclick="toggleProject(this)" aria-expanded="false">
           <div class="proj-tag-dot tag-dsa"></div>
           <div class="proj-header-main">
-            <span class="proj-title">Railway Reservation Waiting List</span>
-            <span class="proj-meta">C · Data Structures · CSN102</span>
+            <span class="proj-title">Railway Waiting List System</span>
+            <span class="proj-meta">2nd semester · 2025–26 · C · Data Structures · CSN102</span>
           </div>
           <div class="proj-chips">
             <span class="chip chip-c">C</span>
@@ -303,13 +298,144 @@
 
     </div><!-- /coding projects -->
 
-    <!-- ECE 1ST YEAR PROJECTS -->
+    <!-- HARDWARE PROJECTS -->
     <div class="proj-category-label reveal" id="hardware-projects" style="margin-top:2.5rem;">
-      <span class="cat-tag ece">ECE Projects — 1st Year</span>
+      <span class="cat-tag ece">Electronics Projects</span>
     </div>
 
     <div class="proj-list">
 
+      <!-- Larson Scanner -->
+      <div class="proj-card reveal d1">
+        <button class="proj-header" onclick="toggleProject(this)" aria-expanded="false">
+          <div class="proj-tag-dot tag-analog"></div>
+          <div class="proj-header-main">
+            <span class="proj-title">Larson Scanner (Knight Rider LED)</span>
+            <span class="proj-meta">2nd semester · 2025–26 · Analog Circuit · NE555 · CD4017 · No Code</span>
+          </div>
+          <div class="proj-chips">
+            <span class="chip chip-analog">Analog</span>
+            <span class="chip chip-hw">Hardware</span>
+          </div>
+          <span class="proj-toggle">+</span>
+        </button>
+        <div class="proj-body">
+          <div class="proj-body-inner">
+            <div class="proj-summary-grid">
+              <div class="proj-summary-item">
+                <span class="psi-label">Problem</span>
+                <span class="psi-text">Can you build a smooth bouncing LED animation using only analog ICs — no microcontroller, no code, just components and logic?</span>
+              </div>
+              <div class="proj-summary-item">
+                <span class="psi-label">What I Built</span>
+                <span class="psi-text">A 5-LED scanner using an NE555 timer in astable mode as the clock and a CD4017 decade counter as the step sequencer. Six 1N4148 diodes wired as OR gates allow LEDs 2, 3 and 4 to fire on both the forward and return sweep — creating the bounce without any programming.</span>
+              </div>
+              <div class="proj-summary-item">
+                <span class="psi-label">Result</span>
+                <span class="psi-text">Sweep speed measured at 1.48–1.52 Hz (within 5% of calculated). 30+ minutes of stable operation, zero false triggers, all five LEDs equally bright.</span>
+              </div>
+            </div>
+            <div class="proj-footer-row">
+              <div class="proj-stack">
+                <span class="stack-label">Tech Stack</span>
+                <span class="stack-item">NE555 Timer</span>
+                <span class="stack-item">CD4017 Counter</span>
+                <span class="stack-item">1N4148 Diodes</span>
+                <span class="stack-item">Breadboard</span>
+              </div>
+              <div class="proj-learning">
+                <span class="learning-label">Key Learning</span>
+                <span class="learning-text">Diodes can work as OR gates without any extra ICs — a real circuit design technique used in professional electronics, and it requires zero programming.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Vibration Leak Detector -->
+      <div class="proj-card reveal d2">
+        <button class="proj-header" onclick="toggleProject(this)" aria-expanded="false">
+          <div class="proj-tag-dot tag-ard"></div>
+          <div class="proj-header-main">
+            <span class="proj-title">Vibration Leak Detector</span>
+            <span class="proj-meta">2nd semester · 2025–26 · Arduino · Accelerometer · I2C</span>
+          </div>
+          <div class="proj-chips">
+            <span class="chip chip-ard">Arduino</span>
+            <span class="chip chip-i2c">I2C</span>
+            <span class="chip chip-sensor">Sensors</span>
+          </div>
+          <span class="proj-toggle">+</span>
+        </button>
+        <div class="proj-body">
+          <div class="proj-body-inner">
+            <div class="proj-summary-grid">
+              <div class="proj-summary-item">
+                <span class="psi-label">Problem</span>
+                <span class="psi-text">Underground pipe leaks waste 30–40% of India's treated water. The leaks are invisible, existing detection methods are expensive, and no affordable solution guides you to the exact leak location.</span>
+              </div>
+              <div class="proj-summary-item">
+                <span class="psi-label">What I Built</span>
+                <span class="psi-text">An Arduino-based detector using two SW-420 vibration sensors and an ADXL345 accelerometer. A 1-second rolling average filters noise, a 2-second confirmation timer eliminates false alarms from vehicles, and PWM buzzer volume increases as you approach the leak.</span>
+              </div>
+              <div class="proj-summary-item">
+                <span class="psi-label">Result</span>
+                <span class="psi-text">Zero false alarms in testing. Leak confirmed correctly every time during continuous vibration. Buzzer volume guided accurately to the strongest vibration point. Auto-calibration adjusted correctly across different environments in 3 seconds.</span>
+              </div>
+            </div>
+            <div class="proj-footer-row">
+              <div class="proj-stack">
+                <span class="stack-label">Tech Stack</span>
+                <span class="stack-item">Arduino UNO</span>
+                <span class="stack-item">ADXL345</span>
+                <span class="stack-item">SW-420</span>
+                <span class="stack-item">I2C LCD</span>
+                <span class="stack-item">PWM Buzzer</span>
+              </div>
+              <div class="proj-learning">
+                <span class="learning-label">Key Learning</span>
+                <span class="learning-text">A 1-second rolling average transformed unstable raw sensor data into reliable decisions — filtering is often more important than the sensor itself in real-world embedded systems.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="proj-card reveal">
+        <button type="button" class="proj-header" onclick="toggleProject(this)" aria-expanded="false">
+          <span class="proj-tag-dot tag-ard"></span>
+          <span class="proj-header-main">
+            <span class="proj-title">Smart Medicine Reminder Box</span>
+            <span class="proj-meta">3rd semester · 2026–27 · Embedded Systems</span>
+          </span>
+          <span class="proj-chips"><span class="chip chip-hw">Hardware</span></span>
+          <span class="proj-toggle" aria-hidden="true">+</span>
+        </button>
+        <div class="proj-body">
+          <div class="proj-body-inner">
+            <div class="proj-summary-grid">
+              <div class="proj-summary-item">
+                <span class="psi-label">Project</span>
+                <span class="psi-text">A medicine reminder box with an OLED display and two LED indicators.</span>
+              </div>
+              <div class="proj-summary-item">
+                <span class="psi-label">Mechanism</span>
+                <span class="psi-text">The controller drives two servos and reads two magnetic reed switches. Each mechanism has its own servo output and switch input.</span>
+              </div>
+              <div class="proj-summary-item">
+                <span class="psi-label">Power</span>
+                <span class="psi-text">The servos share a 5 V supply with a 470 µF capacitor across the power rail. The OLED connects to the controller’s 3.3 V rail.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div><!-- /ece projects -->
+
+    <div class="proj-category-label reveal" style="margin-top:2.5rem;">
+      <span class="cat-tag ece">Practice builds</span>
+    </div>
+    <div class="proj-list">
       <!-- Blinking LED -->
       <div class="proj-card reveal">
         <button class="proj-header" onclick="toggleProject(this)" aria-expanded="false">
@@ -402,104 +528,7 @@
           </div>
         </div>
       </div>
-
-      <!-- Larson Scanner -->
-      <div class="proj-card reveal d1">
-        <button class="proj-header" onclick="toggleProject(this)" aria-expanded="false">
-          <div class="proj-tag-dot tag-analog"></div>
-          <div class="proj-header-main">
-            <span class="proj-title">Larson Scanner (Knight Rider LED)</span>
-            <span class="proj-meta">Analog Circuit · NE555 · CD4017 · No Code</span>
-          </div>
-          <div class="proj-chips">
-            <span class="chip chip-analog">Analog</span>
-            <span class="chip chip-hw">Hardware</span>
-          </div>
-          <span class="proj-toggle">+</span>
-        </button>
-        <div class="proj-body">
-          <div class="proj-body-inner">
-            <div class="proj-summary-grid">
-              <div class="proj-summary-item">
-                <span class="psi-label">Problem</span>
-                <span class="psi-text">Can you build a smooth bouncing LED animation using only analog ICs — no microcontroller, no code, just components and logic?</span>
-              </div>
-              <div class="proj-summary-item">
-                <span class="psi-label">What I Built</span>
-                <span class="psi-text">A 5-LED scanner using an NE555 timer in astable mode as the clock and a CD4017 decade counter as the step sequencer. Six 1N4148 diodes wired as OR gates allow LEDs 2, 3 and 4 to fire on both the forward and return sweep — creating the bounce without any programming.</span>
-              </div>
-              <div class="proj-summary-item">
-                <span class="psi-label">Result</span>
-                <span class="psi-text">Sweep speed measured at 1.48–1.52 Hz (within 5% of calculated). 30+ minutes of stable operation, zero false triggers, all five LEDs equally bright.</span>
-              </div>
-            </div>
-            <div class="proj-footer-row">
-              <div class="proj-stack">
-                <span class="stack-label">Tech Stack</span>
-                <span class="stack-item">NE555 Timer</span>
-                <span class="stack-item">CD4017 Counter</span>
-                <span class="stack-item">1N4148 Diodes</span>
-                <span class="stack-item">Breadboard</span>
-              </div>
-              <div class="proj-learning">
-                <span class="learning-label">Key Learning</span>
-                <span class="learning-text">Diodes can work as OR gates without any extra ICs — a real circuit design technique used in professional electronics, and it requires zero programming.</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Vibration Leak Detector -->
-      <div class="proj-card reveal d2">
-        <button class="proj-header" onclick="toggleProject(this)" aria-expanded="false">
-          <div class="proj-tag-dot tag-ard"></div>
-          <div class="proj-header-main">
-            <span class="proj-title">Vibration Leak Detector</span>
-            <span class="proj-meta">Arduino · Accelerometer · I2C · Final Project</span>
-          </div>
-          <div class="proj-chips">
-            <span class="chip chip-ard">Arduino</span>
-            <span class="chip chip-i2c">I2C</span>
-            <span class="chip chip-sensor">Sensors</span>
-          </div>
-          <span class="proj-toggle">+</span>
-        </button>
-        <div class="proj-body">
-          <div class="proj-body-inner">
-            <div class="proj-summary-grid">
-              <div class="proj-summary-item">
-                <span class="psi-label">Problem</span>
-                <span class="psi-text">Underground pipe leaks waste 30–40% of India's treated water. The leaks are invisible, existing detection methods are expensive, and no affordable solution guides you to the exact leak location.</span>
-              </div>
-              <div class="proj-summary-item">
-                <span class="psi-label">What I Built</span>
-                <span class="psi-text">An Arduino-based detector using two SW-420 vibration sensors and an ADXL345 accelerometer. A 1-second rolling average filters noise, a 2-second confirmation timer eliminates false alarms from vehicles, and PWM buzzer volume increases as you approach the leak.</span>
-              </div>
-              <div class="proj-summary-item">
-                <span class="psi-label">Result</span>
-                <span class="psi-text">Zero false alarms in testing. Leak confirmed correctly every time during continuous vibration. Buzzer volume guided accurately to the strongest vibration point. Auto-calibration adjusted correctly across different environments in 3 seconds.</span>
-              </div>
-            </div>
-            <div class="proj-footer-row">
-              <div class="proj-stack">
-                <span class="stack-label">Tech Stack</span>
-                <span class="stack-item">Arduino UNO</span>
-                <span class="stack-item">ADXL345</span>
-                <span class="stack-item">SW-420</span>
-                <span class="stack-item">I2C LCD</span>
-                <span class="stack-item">PWM Buzzer</span>
-              </div>
-              <div class="proj-learning">
-                <span class="learning-label">Key Learning</span>
-                <span class="learning-text">A 1-second rolling average transformed unstable raw sensor data into reliable decisions — filtering is often more important than the sensor itself in real-world embedded systems.</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-    </div><!-- /ece projects -->
+    </div>
   </div>
 </section>
 
@@ -547,22 +576,32 @@
 
           <div class="r-entry">
             <div class="r-entry-head">
-              <span class="r-entry-title">Vibration Leak Detector</span>
-              <span class="r-entry-date">2025–26 · Dr. Nafees Ahmed</span>
+              <span class="r-entry-title">Railway Seat Booking System</span>
+              <span class="r-entry-date">1st semester · 2025–26 · Ms. Riya Dhama</span>
             </div>
-            <div class="r-entry-sub">Embedded Systems · Arduino · ADXL345 · I2C · SW-420</div>
+            <div class="r-entry-sub">Software · C · File Handling (CSN101)</div>
             <ul>
-              <li>Built an Arduino-based underground pipe leak detector using vibration sensors and an accelerometer</li>
-              <li>Two SW-420 sensors + ADXL345 accelerometer with 1-second rolling average to eliminate sensor noise</li>
-              <li>2-second confirmation timer filters false alarms from vehicles and footsteps</li>
-              <li>PWM buzzer volume increases as you approach the leak for precise location guidance</li>
+              <li>10×4 seat grid with persistent storage via file I/O — data survives program restart</li>
+              <li>Full booking, cancellation, and display operations with input validation</li>
+            </ul>
+          </div>
+
+          <div class="r-entry">
+            <div class="r-entry-head">
+              <span class="r-entry-title">Railway Waiting List System</span>
+              <span class="r-entry-date">2nd semester · 2025–26 · Sanjay Kumar</span>
+            </div>
+            <div class="r-entry-sub">Software · C · Data Structures (CSN102)</div>
+            <ul>
+              <li>Implemented circular queue for waiting list with auto-promotion on cancellation</li>
+              <li>Used structs to manage passenger records; menu-driven CLI with full error handling</li>
             </ul>
           </div>
 
           <div class="r-entry">
             <div class="r-entry-head">
               <span class="r-entry-title">Larson Scanner (Knight Rider LED Display)</span>
-              <span class="r-entry-date">2025–26 · Dr. Saurabh Mishra</span>
+              <span class="r-entry-date">2nd semester · 2025–26 · Dr. Saurabh Mishra</span>
             </div>
             <div class="r-entry-sub">Analog Circuit · NE555 · CD4017 · No Microcontroller</div>
             <ul>
@@ -575,26 +614,25 @@
 
           <div class="r-entry">
             <div class="r-entry-head">
-              <span class="r-entry-title">Railway Waiting List System</span>
-              <span class="r-entry-date">2025–26 · Sanjay Kumar</span>
+              <span class="r-entry-title">Vibration Leak Detector</span>
+              <span class="r-entry-date">2nd semester · 2025–26 · Dr. Nafees Ahmed</span>
             </div>
-            <div class="r-entry-sub">Software · C · Data Structures (CSN102)</div>
+            <div class="r-entry-sub">Embedded Systems · Arduino · ADXL345 · I2C · SW-420</div>
             <ul>
-              <li>Implemented circular queue for waiting list with auto-promotion on cancellation</li>
-              <li>Used structs to manage passenger records; menu-driven CLI with full error handling</li>
+              <li>Built an Arduino-based underground pipe leak detector using vibration sensors and an accelerometer</li>
+              <li>Two SW-420 sensors + ADXL345 accelerometer with 1-second rolling average to eliminate sensor noise</li>
+              <li>2-second confirmation timer filters false alarms from vehicles and footsteps</li>
+              <li>PWM buzzer volume increases as you approach the leak for precise location guidance</li>
             </ul>
           </div>
 
           <div class="r-entry">
             <div class="r-entry-head">
-              <span class="r-entry-title">Railway Seat Booking System</span>
-              <span class="r-entry-date">2025–26 · Ms. Riya Dhama</span>
+              <span class="r-entry-title">Smart Medicine Reminder Box</span>
+              <span class="r-entry-date">3rd semester · 2026–27</span>
             </div>
-            <div class="r-entry-sub">Software · C · File Handling (CSN101)</div>
-            <ul>
-              <li>10×4 seat grid with persistent storage via file I/O — data survives program restart</li>
-              <li>Full booking, cancellation, and display operations with input validation</li>
-            </ul>
+            <div class="r-entry-sub">Embedded Systems · OLED · Servo Control</div>
+            <ul><li>Built a reminder box with two servo mechanisms, magnetic reed switches, an OLED display, and two LED indicators.</li></ul>
           </div>
         </div>
 
@@ -681,7 +719,7 @@
       <div class="contact-left reveal">
         <p class="contact-blurb">Open to internships, collaborations, and <em>interesting conversations.</em></p>
         <p class="contact-note">
-          I'm a first-year student so I'm still building my foundation. But if you have something interesting — a project, an opportunity, or just want to talk hardware — feel free to reach out.
+          I'm an ECE student, so I'm still building my foundation. But if you have something interesting — a project, an opportunity, or just want to talk hardware — feel free to reach out.
         </p>
         <div class="contact-details">
           <a href="mailto:hrshhrj01@gmail.com" class="c-item">
